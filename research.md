@@ -23,10 +23,12 @@ header { height:0px;}
 
 - **L$^3$: Large Lookup Layers**  
   **Albert Tseng**, Christopher De Sa  
+  *International Conference on Machine Learning (ICML)*, 2026  
   [[Paper](https://www.arxiv.org/abs/2601.21461)]
 
 - **Model-Preserving Adaptive Rounding**  
   **Albert Tseng**, Zhaofeng Sun, Christopher De Sa  
+  *International Conference on Machine Learning (ICML)*, 2026  
   [[Paper](https://arxiv.org/abs/2505.22988)] [[Code](https://github.com/Cornell-RelaxML/yaqa)] [[Blog Post](https://www.together.ai/blog/yaqa)]  
 
 - **Training LLMs with MXFP4**  
@@ -69,5 +71,3 @@ header { height:0px;}
 
 See [Google Scholar](https://scholar.google.com/citations?hl=en&user=xGo0C5UAAAAJ) for more.
 
-\
-Last updated January 2026.

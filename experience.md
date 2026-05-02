@@ -21,13 +21,13 @@ header { height:0px;}
 
 ### Experience
 
-- AWS AI: *Applied Scientist Intern*  
-  Scale Team, AIRE Organziation  
-  May 2024 -- January 2025
-
 - Cornell: *PhD Student*  
   Advisor: Chris De Sa  
-  August 2022 -- Present
+  August 2022 -- May 2026
+
+- AWS AI: *Applied Scientist Intern*  
+  Under Youngsuk Park  
+  May 2024 -- January 2025
 
 - Nuro: *ML Engineer*    
   ML Research Team  
@@ -35,8 +35,3 @@ header { height:0px;}
 
 - Caltech: *Undergrad*  
   September 2017 -- March 2021
-
-See [LinkedIn](https://www.linkedin.com/in/tsengalb/) for more.
-
-\
-Last updated May 2025.

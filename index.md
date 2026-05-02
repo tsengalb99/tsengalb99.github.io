@@ -22,10 +22,7 @@ header { height:0px;}
 <div style="text-align: justify">
 | | |
 |------|--|
-| I am a third year PhD candidate in the CS Department at Cornell, where I am advised by Chris De Sa. My research focuses on efficient machine learning systems, such as model quantization algorithms that accelerate inference. I am supported by the NSF Graduate Research Fellowship. \
+| I recently completed my PhD in Computer Science at Cornell, where I was advised by Chris De Sa. My research focused on making machine learning systems more efficient, such as through model quantization algorithms and sparse architectures. I was supported by the NSF Graduate Research Fellowship. \
 \
 Before my PhD, I worked on autonomous vehicles at Nuro. I recieved my BS in CS with an IDS minor from Caltech, where I also worked with Yisong Yue's group.| ![](resources/picture-circ.jpg) |
 </div>
-
-\
-\ Last updated May 2025.
